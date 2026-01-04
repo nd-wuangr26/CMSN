@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Đào Tuyết Ngân</title>
+
+    <!-- Fonts: Cormorant Garamond (Serif) & Montserrat (Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- External Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Dependencies -->
+    <script src="https://unpkg.com/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+
+    <!-- 0. PRE-LOADER / ENTRY OVERLAY -->
+    <div id="entry-overlay">
+        <div class="entry-content">
+            <h1 class="entry-title">A Story Waiting to be Told</h1>
+            <button id="enter-btn">Explore Experience</button>
+            <p class="headphones-notice">🎧 Use headphones for best immersion</p>
+        </div>
+    </div>
+
+    <!-- FILM GRAIN OVERLAY -->
+    <div class="noise-overlay"></div>
+
+    <!-- AUDIO -->
+    <audio id="bg-music" loop>
+        <source src="assets/bg-music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- CONTENT WRAPPER -->
+    <main class="app-wrapper">
+
+        <!-- 1. HERO SECTION -->
+        <section id="hero" class="section hero">
+            <div class="hero-bg-parallax"></div>
+
+            <div class="hero-content">
+                <div class="overflow-hidden">
+                    <h2 class="hero-eyebrow">A Special Day For</h2>
+                </div>
+                <div class="overflow-hidden">
+                    <h1 class="hero-title">Đào Tuyết Ngân</h1>
+                </div>
+                <div class="overflow-hidden">
+                    <p class="hero-date">January 5th</p>
+                </div>
+            </div>
+
+            <div class="scroll-hint">
+                <span>Begin the Journey</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- 2. INTRO SECTION (Pinned) -->
+        <section id="intro" class="section intro">
+            <div class="intro-content">
+                <p class="intro-text">
+                    Another journey around the sun.<br>
+                    Another chapter waiting to be written.<br>
+                    Thank you for blooming so beautifully and standing so strong.<br>
+                </p>
+            </div>
+        </section>
+
+        <!-- 3. MEMORY GALLERY -->
+        <section id="gallery" class="section gallery">
+            <div class="container">
+                <h2 class="section-heading">Fragments of Time</h2>
+                <div class="gallery-grid">
+                    <!-- Images with grayscale class initially -->
+                    <div class="gallery-item parallax-fast">
+                        <img src="assets/Ngan1.jpg" loading="lazy" alt="Memory">
+                    </div>
+                    <div class="gallery-item parallax-slow">
+                        <img src="assets/Ngan2.jpg" loading="lazy" alt="Memory">
+                    </div>
+                    <div class="gallery-item parallax-med">
+                        <img src="assets/Ngan3.jpg" loading="lazy" alt="Memory">
+                    </div>
+                    <div class="gallery-item parallax-fast">
+                        <img src="assets/Ngan4.jpg" loading="lazy" alt="Memory">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. TIMELINE SECTION (SVG Line) -->
+        <section id="timeline" class="section timeline">
+            <div class="container">
+                <h2 class="section-heading">The Journey So Far</h2>
+
+                <div class="timeline-container">
+                    <!-- SVG for drawing the line -->
+                    <svg class="timeline-svg" preserveAspectRatio="none" viewBox="0 0 10 1000">
+                        <path class="timeline-path" d="M 5 0 L 5 1000" fill="none" stroke="rgba(255,255,255,0.3)"
+                            stroke-width="2" />
+                        <path class="timeline-draw" d="M 5 0 L 5 1000" fill="none" stroke="#d4af37" stroke-width="2" />
+                    </svg>
+
+                    <div class="timeline-node left">
+                        <span class="year">Chông như cao bồi ý nhỉ</span>
+                        <div class="node-content">
+                            <div class="timeline-img-frame">
+                                <img src="assets/Ngan5.jpg" alt="Journey 1">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-node right">
+                        <span class="year">Photto bụt</span>
+                        <div class="node-content">
+                            <div class="timeline-img-frame">
+                                <img src="assets/Ngan6.jpg" alt="Journey 2">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-node left">
+                        <span class="year"> Ai bảo HDPE là ngon</br>
+                            DTN mới ngon luôn!</span>
+                        <div class="node-content">
+                            <div class="timeline-img-frame">
+                                <img src="assets/Ngan7.jpg" alt="Journey 3">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-node right">
+                        <span class="year">Không cần filter luôn</span>
+                        <div class="node-content">
+                            <div class="timeline-img-frame">
+                                <img src="assets/Ngan8.jpg" alt="Journey 4">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-node left">
+                        <span class="year">Suy gơn</span>
+                        <div class="node-content">
+                            <div class="timeline-img-frame">
+                                <img src="assets/Ngan9.jpg" alt="Journey 5">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-node right">
+                        <span class="year">Con sớt con sủng đồ</span>
+                        <div class="node-content">
+                            <div class="timeline-img-frame">
+                                <img src="assets/Ngan10.jpg" alt="Journey 6">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-node left">
+                        <span class="year">Không còn gì để lói! Sầu bíu tì phùn</span>
+                        <div class="node-content">
+                            <div class="timeline-img-frame">
+                                <img src="assets/Ngan11.jpg" alt="Journey 7">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-node right">
+                        <span class="year">Vitage</span>
+                        <div class="node-content">
+                            <div class="timeline-img-frame">
+                                <img src="assets/Ngan12.jpg" alt="Journey 8">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. EMOTIONAL CLIMAX -->
+        <section id="emotional" class="section emotional">
+            <div class="container">
+                <h2 class="emotional-heading" id="typewriter-target"></h2>
+            </div>
+        </section>
+
+        <!-- 6. FINALE & FIREWORKS -->
+        <section id="finale" class="section finale">
+            <canvas id="fireworks-canvas"></canvas>
+            <div class="finale-content">
+                <h1 class="finale-title">Happy Birthday Đào Tuyết Ngân</h1>
+                <button id="back-to-top" class="nav-btn">Replay Journey</button>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
