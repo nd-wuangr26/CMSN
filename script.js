@@ -206,7 +206,7 @@ function initAnimations() {
 // --- 5. TYPEWRITER ---
 function startTypewriter() {
     const textTarget = document.getElementById('typewriter-target');
-    const text = "Năm vừa qua là sự truởng thành lớn nhất nhất với bản thân em. Mong rằng bắt đầu một tuổi mới, với tuổi 22 này đối xử lý em nhẹ nhàng hơn, hạnh phúc hơn, xinh đẹp hơn, thành công hơn. Có thể em sẽ gặp những khó khăn trong cụôc sống nhưng anh tin chắc em luôn luôn mạnh mẽ bước qua như một bước trưởng thành đơn giản thôi. Anh tin em sẽ làm được!";
+    const text = "Năm vừa qua là sự truởng thành lớn nhất nhất với bản thân em. Mong rằng bắt đầu một tuổi mới, với tuổi 22 này đối xử  với em nhẹ nhàng hơn, hạnh phúc hơn, xinh đẹp hơn, thành công hơn. Có thể em sẽ gặp những khó khăn trong cụôc sống nhưng anh tin chắc em luôn luôn mạnh mẽ bước qua như một bước trưởng thành đơn giản thôi. Anh tin em sẽ làm được!";
 
     // Split text for staggered reveal (better than charByChar DOM manipulation for performance?)
     // Actually charByChar is more classic cinematic.
